@@ -38,24 +38,30 @@ line con 0
 end
 ```
 
-## Latest from routerjockey.com
+## `tonhe# show logging`
 
 <!-- posts:start -->
-- [HopMatrix: The Network Toolkit My Day Job Ships](https://routerjockey.com/hopmatrix-review/) <sub>Nov 24, 2026</sub>
-- [Tailcat: Netcat Over Tailscale's Data Plane, No Account Required](https://routerjockey.com/tailcat/) <sub>Nov 19, 2026</sub>
-- [Spanning Tree Deep Dive, Part 1: The Standard Never Shuts a Port Down](https://routerjockey.com/spanning-tree-deep-dive/) <sub>Nov 17, 2026</sub>
-- [octomon: Is It the Wi-Fi, the ISP or the Internet?](https://routerjockey.com/octomon/) <sub>Nov 12, 2026</sub>
-- [Labs as Code, Part 2: Real Images, Real Topology](https://routerjockey.com/labs-as-code-part-2/) <sub>Nov 10, 2026</sub>
+| Timestamp | Message |
+|---|---|
+| `*Nov 24 2026` | `%BLOG-5-POST:` [HopMatrix: The Network Toolkit My Day Job Ships](https://routerjockey.com/hopmatrix-review/) |
+| `*Nov 19 2026` | `%BLOG-5-POST:` [Tailcat: Netcat Over Tailscale's Data Plane, No Account Required](https://routerjockey.com/tailcat/) |
+| `*Nov 17 2026` | `%BLOG-5-POST:` [Spanning Tree Deep Dive, Part 1: The Standard Never Shuts a Port Down](https://routerjockey.com/spanning-tree-deep-dive/) |
+| `*Nov 12 2026` | `%BLOG-5-POST:` [octomon: Is It the Wi-Fi, the ISP or the Internet?](https://routerjockey.com/octomon/) |
+| `*Nov 10 2026` | `%BLOG-5-POST:` [Labs as Code, Part 2: Real Images, Real Topology](https://routerjockey.com/labs-as-code-part-2/) |
 <!-- posts:end -->
 
-## Network tools
+## `tonhe# show inventory`
 
-- **[viaduct](https://github.com/tonhe/viaduct)** -- terminal-native traceroute with real-time ECMP multipath discovery
-- **[linecon](https://github.com/tonhe/linecon)** -- `line con 0`: portable SSH, Telnet and serial client that still talks to the crusty old gear
-- **[nbor](https://github.com/tonhe/nbor)** -- TUI for discovering neighbors via CDP and LLDP
-- **[flo](https://github.com/tonhe/flo)** -- TUI SNMP interface monitor with concurrent dashboards
-- **[headsup](https://github.com/tonhe/headsup)** -- terminal UI and CLI for administering headscale
-- **[wiremap](https://github.com/tonhe/wiremap)** -- network assessment in a Flask
+| NAME | PID | DESCR |
+|---|---|---|
+| [viaduct](https://github.com/tonhe/viaduct) | Go | Terminal-native traceroute with real-time ECMP multipath discovery |
+| [linecon](https://github.com/tonhe/linecon) | Rust | `line con 0`: SSH, Telnet and serial client that still talks to the crusty old gear |
+| [nbor](https://github.com/tonhe/nbor) | Go | TUI for discovering neighbors via CDP and LLDP |
+| [flo](https://github.com/tonhe/flo) | Go | TUI SNMP interface monitor with concurrent dashboards |
+| [headsup](https://github.com/tonhe/headsup) | Go | Terminal UI and CLI for administering headscale |
+| [wiremap](https://github.com/tonhe/wiremap) | Python | Network assessment in a Flask |
+| [switchcraft](https://github.com/tonhe/switchcraft) | Python | Excel workbook in, Catalyst IOS-XE configs out |
+| [routerjockey-labs](https://github.com/tonhe/routerjockey-labs) | Shell | Companion labs and code for the routerjockey.com series |
 
 ```bash
 brew tap tonhe/tap && brew install viaduct nbor flo headsup
@@ -63,27 +69,26 @@ brew tap tonhe/tap && brew install viaduct nbor flo headsup
 
 <img src="https://github.com/tonhe/viaduct/raw/main/img/demo.gif" alt="viaduct tracing ECMP paths in a terminal" width="820">
 
-## Network automation
+## `tonhe# show processes`
 
-- **[switchcraft](https://github.com/tonhe/switchcraft)** -- Excel workbook in, Catalyst IOS-XE configs out
-- **[routerjockey-labs](https://github.com/tonhe/routerjockey-labs)** -- companion labs and code for the routerjockey.com series
+| PID | Process | Description |
+|---:|---|---|
+| 1 | [agent-loop](https://github.com/tonhe/agent-loop) | GitHub Actions that run Claude Code as an unattended issue-to-PR loop, guardrails in scripts not prompts |
+| 2 | [parcel-sync](https://github.com/tonhe/parcel-sync) | Gmail shipping notices to Parcel, automatically |
+| 3 | [tm](https://github.com/tonhe/tm) | tmux session switcher built on gum |
+| 4 | [dotfiles](https://github.com/tonhe/dotfiles) | The config that follows me to every new machine |
 
-## Homelab & glue
+## `tonhe# show interfaces description`
 
-- **[agent-loop](https://github.com/tonhe/agent-loop)** -- reusable GitHub Actions that run Claude Code as an unattended issue-to-PR loop, guardrails in scripts not prompts
-- **[parcel-sync](https://github.com/tonhe/parcel-sync)** -- Gmail shipping notices to Parcel, automatically
-- **[tm](https://github.com/tonhe/tm)** -- a pretty tmux session switcher built on gum
-- **[dotfiles](https://github.com/tonhe/dotfiles)** -- the config that follows me to every new machine
+| Interface | Status | Protocol | Description |
+|---|---|---|---|
+| [mattke.racing](https://mattke.racing) | up | down | 427-powered Colorado drag truck. Engine #2 in progress |
+| [dragstrips.org](https://dragstrips.org) | up | up | Every U.S. and Canadian drag strip, past and present, on one map |
+| [knightcap.app](https://knightcap.app) | up | up | Daily chess puzzles |
+| [recipes.mattke.net](https://recipes.mattke.net) | up | up | Family recipes in the cooks' own words and handwriting |
+| [flatnetworksociety.com](https://flatnetworksociety.com) | up | up | We don't exist. There is no spanning tree. |
 
-## Side quests
-
-- **[mattke.racing](https://mattke.racing)** -- build log and timeslips for my 427-powered Colorado drag truck
-- **[dragstrips.org](https://dragstrips.org)** -- every U.S. and Canadian drag strip, past and present, on one map
-- **[knightcap.app](https://knightcap.app)** -- daily chess puzzles
-- **[recipes.mattke.net](https://recipes.mattke.net)** -- family recipes in the cooks' own words and handwriting
-- **[flatnetworksociety.com](https://flatnetworksociety.com)** -- we don't exist; there is no spanning tree
-
-## Daily drivers
+## `tonhe# show version`
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)

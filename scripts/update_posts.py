@@ -14,11 +14,11 @@ with urllib.request.urlopen(req, timeout=30) as r:
 
 lines = []
 for item in root.iter("item"):
-    title = (item.findtext("title") or "").strip().replace("[", "\\[").replace("]", "\\]")
+    title = (item.findtext("title") or "").strip().replace("[", "\\[").replace("]", "\\]").replace("|", "\\|")
     link = (item.findtext("guid") or item.findtext("link") or "").strip()
-    date = parsedate_to_datetime(item.findtext("pubDate")).strftime("%b %d, %Y")
+    date = parsedate_to_datetime(item.findtext("pubDate")).strftime("%b %d %Y")
     if title and link.startswith("https://routerjockey.com/"):
-        lines.append(f"- [{title}]({link}) <sub>{date}</sub>")
+        lines.append(f"| `*{date}` | `%BLOG-5-POST:` [{title}]({link}) |")
     if len(lines) == COUNT:
         break
 
@@ -26,7 +26,7 @@ if not lines:
     raise SystemExit("no posts parsed; leaving README untouched")
 
 readme = open("README.md", encoding="utf-8").read()
-block = f"{START}\n" + "\n".join(lines) + f"\n{END}"
+block = f"{START}\n| Timestamp | Message |\n|---|---|\n" + "\n".join(lines) + f"\n{END}"
 new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, readme, flags=re.S)
 if new != readme:
     open("README.md", "w", encoding="utf-8").write(new)
