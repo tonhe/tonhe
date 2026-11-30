@@ -4,10 +4,9 @@
 </picture>
 
 <pre>
-<b>tonhe#show running-config</b>
 Building configuration...
 
-Current configuration : 682 bytes
+Current configuration : 733 bytes
 !
 hostname tonhe
 !
@@ -19,24 +18,23 @@ interface Life0/0
  ip address dhcp
  no shutdown
 !
-router ospf 1
- network go 0.0.0.0 area 0
- network rust 0.0.0.0 area 0
- network python 0.0.0.0 area 0
- passive-interface vendor-fluff
+ip route 0.0.0.0 0.0.0.0 192.0.2.1 name go
+ip route 0.0.0.0 0.0.0.0 192.0.2.2 name rust
+ip route 0.0.0.0 0.0.0.0 192.0.2.3 name python
+ip route 0.0.0.0 0.0.0.0 Null0 250 name vendor-fluff
 !
 snmp-server location North-central Indiana
 snmp-server contact <a href="https://routerjockey.com">routerjockey.com</a>
 !
 banner motd ^C
- 25+ years: ISPs, data centers, finance, gov, vendors, consulting
- 2015-2025: Lippert, network lead to Head of Strategy & Architecture
- Now: back in networking, happiest my terminal has been in years
+25+ years: ISPs, data centers, finance, gov, vendors, consulting
+2015-2025: Lippert, network lead to Head of Strategy &amp; Architecture
+Now: back in networking, happiest my terminal has been in years
 ^C
 !
 line con 0
  exec-timeout 0 0
- transport preferred ssh
+ logging synchronous
 !
 end
 </pre>
@@ -44,11 +42,13 @@ end
 <!-- posts:start -->
 <pre>
 <b>tonhe#show logging</b>
-*Nov 24: %BLOG-5-POST: <a href="https://routerjockey.com/hopmatrix-review/">HopMatrix: The Network Toolkit My Day Job Ships</a>
-*Nov 19: %BLOG-5-POST: <a href="https://routerjockey.com/tailcat/">Tailcat: Netcat Over Tailscale's Data Plane, No Account…</a>
-*Nov 17: %BLOG-5-POST: <a href="https://routerjockey.com/spanning-tree-deep-dive/">Spanning Tree Deep Dive, Part 1: The Standard Never Shuts…</a>
-*Nov 12: %BLOG-5-POST: <a href="https://routerjockey.com/octomon/">octomon: Is It the Wi-Fi, the ISP or the Internet?</a>
-*Nov 10: %BLOG-5-POST: <a href="https://routerjockey.com/labs-as-code-part-2/">Labs as Code, Part 2: Real Images, Real Topology</a>
+Log Buffer (8192 bytes):
+
+*Nov 24 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/hopmatrix-review/">HopMatrix: The Network Toolkit My Day Job Ships</a>
+*Nov 19 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/tailcat/">Tailcat: Netcat Over Tailscale's Data Plane, No Account...</a>
+*Nov 17 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/spanning-tree-deep-dive/">Spanning Tree Deep Dive, Part 1: The Standard Never...</a>
+*Nov 12 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/octomon/">octomon: Is It the Wi-Fi, the ISP or the Internet?</a>
+*Nov 10 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/labs-as-code-part-2/">Labs as Code, Part 2: Real Images, Real Topology</a>
 </pre>
 <!-- posts:end -->
 
@@ -83,7 +83,7 @@ PID: Shell   , VID: V01, SN: tonhe/routerjockey-labs
 brew tap tonhe/tap && brew install viaduct nbor flo headsup
 ```
 
-<img src="https://github.com/tonhe/viaduct/raw/main/img/demo.gif" alt="viaduct tracing ECMP paths in a terminal" width="820">
+<img src="https://github.com/tonhe/viaduct/raw/main/img/demo.gif" alt="viaduct tracing ECMP paths in a terminal" width="100%">
 
 <pre>
 <b>tonhe#show processes</b>
@@ -106,13 +106,15 @@ Interface               Status  Protocol  Description
 
 <pre>
 <b>tonhe#show version</b>
+tonhe uptime is 27 years
+
 Languages : <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
 Platforms : <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco"> <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu"> <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale">
 Tools     : <img src="https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white" alt="tmux"> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude">
 </pre>
 
 <details>
-<summary><code>tonhe#show tech-support</code></summary>
+<summary><tt><b>tonhe#show tech-support</b></tt></summary>
 <pre>
 ------------------ show hobbies ------------------
 woodworking, 3D printing, photography, board games,

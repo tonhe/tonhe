@@ -17,9 +17,10 @@ lines = []
 for item in root.iter("item"):
     title = (item.findtext("title") or "").strip()
     if len(title) > 60:
-        title = title[:59].rsplit(" ", 1)[0].rstrip(",:;") + "\u2026"
+        title = title[:57].rsplit(" ", 1)[0].rstrip(",:;") + "..."
     link = (item.findtext("guid") or item.findtext("link") or "").strip()
-    date = parsedate_to_datetime(item.findtext("pubDate")).strftime("%b %d")
+    d = parsedate_to_datetime(item.findtext("pubDate"))
+    date = f"{d:%b} {d.day:>2} {d:%H:%M:%S}.000"
     if title and link.startswith("https://routerjockey.com/"):
         lines.append(f'*{date}: %BLOG-5-POST: <a href="{escape(link)}">{escape(title, quote=False)}</a>')
     if len(lines) == COUNT:
@@ -28,9 +29,12 @@ for item in root.iter("item"):
 if not lines:
     raise SystemExit("no posts parsed; leaving README untouched")
 
+from datetime import date as _d
+date_now = _d.today()
 readme = open("README.md", encoding="utf-8").read()
-block = f"{START}\n<pre>\n<b>tonhe#show logging</b>\n" + "\n".join(lines) + f"\n</pre>\n{END}"
+block = f"{START}\n<pre>\n<b>tonhe#show logging</b>\nLog Buffer (8192 bytes):\n\n" + "\n".join(lines) + f"\n</pre>\n{END}"
 new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, readme, flags=re.S)
+new = re.sub(r"tonhe uptime is \d+ years", f"tonhe uptime is {date_now.year - 1999} years", new)
 if new != readme:
     open("README.md", "w", encoding="utf-8").write(new)
     print("README updated")
