@@ -16,8 +16,8 @@ with urllib.request.urlopen(req, timeout=30) as r:
 lines = []
 for item in root.iter("item"):
     title = (item.findtext("title") or "").strip()
-    if len(title) > 56:
-        title = title[:55].rsplit(" ", 1)[0].rstrip(",:;") + "\u2026"
+    if len(title) > 60:
+        title = title[:59].rsplit(" ", 1)[0].rstrip(",:;") + "\u2026"
     link = (item.findtext("guid") or item.findtext("link") or "").strip()
     date = parsedate_to_datetime(item.findtext("pubDate")).strftime("%b %d")
     if title and link.startswith("https://routerjockey.com/"):
@@ -29,7 +29,7 @@ if not lines:
     raise SystemExit("no posts parsed; leaving README untouched")
 
 readme = open("README.md", encoding="utf-8").read()
-block = f"{START}\n<pre>\n<b>tonhe# show logging</b>\n" + "\n".join(lines) + f"\n</pre>\n{END}"
+block = f"{START}\n<pre>\n<b>tonhe#show logging</b>\n" + "\n".join(lines) + f"\n</pre>\n{END}"
 new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, readme, flags=re.S)
 if new != readme:
     open("README.md", "w", encoding="utf-8").write(new)
