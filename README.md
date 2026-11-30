@@ -61,7 +61,7 @@ end
 | [headsup](https://github.com/tonhe/headsup) | Go | Terminal UI and CLI for administering headscale |
 | [wiremap](https://github.com/tonhe/wiremap) | Python | Network assessment in a Flask |
 | [switchcraft](https://github.com/tonhe/switchcraft) | Python | Excel workbook in, Catalyst IOS-XE configs out |
-| [routerjockey-labs](https://github.com/tonhe/routerjockey-labs) | Shell | Companion labs and code for the routerjockey.com series |
+| [routerjockey&#8209;labs](https://github.com/tonhe/routerjockey-labs) | Shell | Companion labs and code for the routerjockey.com series |
 
 ```bash
 brew tap tonhe/tap && brew install viaduct nbor flo headsup
@@ -73,8 +73,8 @@ brew tap tonhe/tap && brew install viaduct nbor flo headsup
 
 | PID | Process | Description |
 |---:|---|---|
-| 1 | [agent-loop](https://github.com/tonhe/agent-loop) | GitHub Actions that run Claude Code as an unattended issue-to-PR loop, guardrails in scripts not prompts |
-| 2 | [parcel-sync](https://github.com/tonhe/parcel-sync) | Gmail shipping notices to Parcel, automatically |
+| 1 | [agent&#8209;loop](https://github.com/tonhe/agent-loop) | GitHub Actions that run Claude Code as an unattended issue-to-PR loop, guardrails in scripts not prompts |
+| 2 | [parcel&#8209;sync](https://github.com/tonhe/parcel-sync) | Gmail shipping notices to Parcel, automatically |
 | 3 | [tm](https://github.com/tonhe/tm) | tmux session switcher built on gum |
 | 4 | [dotfiles](https://github.com/tonhe/dotfiles) | The config that follows me to every new machine |
 
