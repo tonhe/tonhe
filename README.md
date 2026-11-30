@@ -15,7 +15,7 @@
 </div>
 
 ```console
-routerjockey# show running-config | section tonhe
+tonhe# show running-config
 hostname tonhe
 !
 interface Life0/0
