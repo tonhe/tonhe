@@ -38,30 +38,43 @@ line con 0
 end
 ```
 
-## `tonhe# show logging`
-
 <!-- posts:start -->
-| Timestamp | Message |
-|---|---|
-| <code>*Nov&nbsp;24&nbsp;2026</code> | `%BLOG-5-POST:` [HopMatrix: The Network Toolkit My Day Job Ships](https://routerjockey.com/hopmatrix-review/) |
-| <code>*Nov&nbsp;19&nbsp;2026</code> | `%BLOG-5-POST:` [Tailcat: Netcat Over Tailscale's Data Plane, No Account Required](https://routerjockey.com/tailcat/) |
-| <code>*Nov&nbsp;17&nbsp;2026</code> | `%BLOG-5-POST:` [Spanning Tree Deep Dive, Part 1: The Standard Never Shuts a Port Down](https://routerjockey.com/spanning-tree-deep-dive/) |
-| <code>*Nov&nbsp;12&nbsp;2026</code> | `%BLOG-5-POST:` [octomon: Is It the Wi-Fi, the ISP or the Internet?](https://routerjockey.com/octomon/) |
-| <code>*Nov&nbsp;10&nbsp;2026</code> | `%BLOG-5-POST:` [Labs as Code, Part 2: Real Images, Real Topology](https://routerjockey.com/labs-as-code-part-2/) |
+<pre>
+<b>tonhe# show logging</b>
+*Nov 24: %BLOG-5-POST: <a href="https://routerjockey.com/hopmatrix-review/">HopMatrix: The Network Toolkit My Day Job Ships</a>
+*Nov 19: %BLOG-5-POST: <a href="https://routerjockey.com/tailcat/">Tailcat: Netcat Over Tailscale's Data Plane, No Account…</a>
+*Nov 17: %BLOG-5-POST: <a href="https://routerjockey.com/spanning-tree-deep-dive/">Spanning Tree Deep Dive, Part 1: The Standard Never Shuts a…</a>
+*Nov 12: %BLOG-5-POST: <a href="https://routerjockey.com/octomon/">octomon: Is It the Wi-Fi, the ISP or the Internet?</a>
+*Nov 10: %BLOG-5-POST: <a href="https://routerjockey.com/labs-as-code-part-2/">Labs as Code, Part 2: Real Images, Real Topology</a>
+</pre>
 <!-- posts:end -->
 
-## `tonhe# show inventory`
+<pre>
+<b>tonhe# show inventory</b>
+NAME: "<a href="https://github.com/tonhe/viaduct">viaduct</a>", DESCR: "ECMP multipath traceroute for the terminal"
+PID: Go      , VID: V01, SN: tonhe/viaduct
 
-| NAME | PID | DESCR |
-|---|---|---|
-| [viaduct](https://github.com/tonhe/viaduct) | Go | Terminal-native traceroute with real-time ECMP multipath discovery |
-| [linecon](https://github.com/tonhe/linecon) | Rust | `line con 0`: SSH, Telnet and serial client that still talks to the crusty old gear |
-| [nbor](https://github.com/tonhe/nbor) | Go | TUI for discovering neighbors via CDP and LLDP |
-| [flo](https://github.com/tonhe/flo) | Go | TUI SNMP interface monitor with concurrent dashboards |
-| [headsup](https://github.com/tonhe/headsup) | Go | Terminal UI and CLI for administering headscale |
-| [wiremap](https://github.com/tonhe/wiremap) | Python | Network assessment in a Flask |
-| [switchcraft](https://github.com/tonhe/switchcraft) | Python | Excel workbook in, Catalyst IOS-XE configs out |
-| [routerjockey&#8209;labs](https://github.com/tonhe/routerjockey-labs) | Shell | Companion labs and code for the routerjockey.com series |
+NAME: "<a href="https://github.com/tonhe/linecon">linecon</a>", DESCR: "SSH, Telnet and serial client for crusty old gear"
+PID: Rust    , VID: V01, SN: tonhe/linecon
+
+NAME: "<a href="https://github.com/tonhe/nbor">nbor</a>", DESCR: "TUI for discovering neighbors via CDP and LLDP"
+PID: Go      , VID: V01, SN: tonhe/nbor
+
+NAME: "<a href="https://github.com/tonhe/flo">flo</a>", DESCR: "TUI SNMP interface monitor with concurrent dashboards"
+PID: Go      , VID: V01, SN: tonhe/flo
+
+NAME: "<a href="https://github.com/tonhe/headsup">headsup</a>", DESCR: "Terminal UI and CLI for administering headscale"
+PID: Go      , VID: V01, SN: tonhe/headsup
+
+NAME: "<a href="https://github.com/tonhe/wiremap">wiremap</a>", DESCR: "Network assessment in a Flask"
+PID: Python  , VID: V01, SN: tonhe/wiremap
+
+NAME: "<a href="https://github.com/tonhe/switchcraft">switchcraft</a>", DESCR: "Excel workbook in, Catalyst IOS-XE configs out"
+PID: Python  , VID: V01, SN: tonhe/switchcraft
+
+NAME: "<a href="https://github.com/tonhe/routerjockey-labs">routerjockey-labs</a>", DESCR: "Labs for the routerjockey.com series"
+PID: Shell   , VID: V01, SN: tonhe/routerjockey-labs
+</pre>
 
 ```bash
 brew tap tonhe/tap && brew install viaduct nbor flo headsup
@@ -69,26 +82,26 @@ brew tap tonhe/tap && brew install viaduct nbor flo headsup
 
 <img src="https://github.com/tonhe/viaduct/raw/main/img/demo.gif" alt="viaduct tracing ECMP paths in a terminal" width="820">
 
-## `tonhe# show processes`
+<pre>
+<b>tonhe# show processes</b>
+ PID  Runtime  Process      Description
+   1  Shell    <a href="https://github.com/tonhe/agent-loop">agent-loop</a>   Claude Code issue-to-PR loop, guardrails in scripts
+   2  Python   <a href="https://github.com/tonhe/parcel-sync">parcel-sync</a>  Gmail shipping notices to Parcel, automatically
+   3  Shell    <a href="https://github.com/tonhe/tm">tm</a>           tmux session switcher built on gum
+   4  Shell    <a href="https://github.com/tonhe/dotfiles">dotfiles</a>     The config that follows me to every new machine
+</pre>
 
-| PID | Process | Description |
-|---:|---|---|
-| 1 | [agent&#8209;loop](https://github.com/tonhe/agent-loop) | GitHub Actions that run Claude Code as an unattended issue-to-PR loop, guardrails in scripts not prompts |
-| 2 | [parcel&#8209;sync](https://github.com/tonhe/parcel-sync) | Gmail shipping notices to Parcel, automatically |
-| 3 | [tm](https://github.com/tonhe/tm) | tmux session switcher built on gum |
-| 4 | [dotfiles](https://github.com/tonhe/dotfiles) | The config that follows me to every new machine |
+<pre>
+<b>tonhe# show interfaces description</b>
+Interface               Status  Protocol  Description
+<a href="https://mattke.racing">mattke.racing</a>           up      down      427 drag truck, engine #2 in progress
+<a href="https://dragstrips.org">dragstrips.org</a>          up      up        Every drag strip in the U.S. and Canada
+<a href="https://knightcap.app">knightcap.app</a>           up      up        Daily chess puzzles
+<a href="https://recipes.mattke.net">recipes.mattke.net</a>      up      up        Family recipes in the cooks' own hand
+<a href="https://flatnetworksociety.com">flatnetworksociety.com</a>  up      up        We don't exist. No spanning tree.
+</pre>
 
-## `tonhe# show interfaces description`
-
-| Interface | Status | Protocol | Description |
-|---|---|---|---|
-| [mattke.racing](https://mattke.racing) | up | down | 427-powered Colorado drag truck. Engine #2 in progress |
-| [dragstrips.org](https://dragstrips.org) | up | up | Every U.S. and Canadian drag strip, past and present, on one map |
-| [knightcap.app](https://knightcap.app) | up | up | Daily chess puzzles |
-| [recipes.mattke.net](https://recipes.mattke.net) | up | up | Family recipes in the cooks' own words and handwriting |
-| [flatnetworksociety.com](https://flatnetworksociety.com) | up | up | We don't exist. There is no spanning tree. |
-
-## `tonhe# show version`
+<pre><b>tonhe# show version</b></pre>
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
