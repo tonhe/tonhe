@@ -4,8 +4,6 @@
 
 **Breaking networks since 1999. Explaining how since 2008.**
 
-Infrastructure Architect at RedEye Network Solutions · Packet Pushers guest · Tech Field Day delegate · Cisco Champion
-
 [![routerjockey.com](https://img.shields.io/badge/blog-routerjockey.com-0a66c2?style=for-the-badge&logo=rss&logoColor=white)](https://routerjockey.com)
 [![anthonymattke.com](https://img.shields.io/badge/web-anthonymattke.com-222?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anthonymattke.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-anthonymattke-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anthonymattke)
