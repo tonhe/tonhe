@@ -43,39 +43,45 @@ line con 0
 end
 ```
 
-## 🛠️ Terminal tools
+## Network tools
 
-The pinned repos above are the headliners. Also worth a look: **[nbor](https://github.com/tonhe/nbor)**, a TUI for CDP/LLDP neighbor discovery. Most of them install from my tap:
+- **[viaduct](https://github.com/tonhe/viaduct)** -- terminal-native traceroute with real-time ECMP multipath discovery
+- **[linecon](https://github.com/tonhe/linecon)** -- `line con 0`: portable SSH, Telnet and serial client that still talks to the crusty old gear
+- **[nbor](https://github.com/tonhe/nbor)** -- TUI for discovering neighbors via CDP and LLDP
+- **[flo](https://github.com/tonhe/flo)** -- TUI SNMP interface monitor with concurrent dashboards
+- **[headsup](https://github.com/tonhe/headsup)** -- terminal UI and CLI for administering headscale
+- **[wiremap](https://github.com/tonhe/wiremap)** -- network assessment in a Flask
 
 ```bash
 brew tap tonhe/tap && brew install viaduct nbor flo headsup
 ```
 
-## ⚙️ Network automation
+## Network automation
 
+- **[switchcraft](https://github.com/tonhe/switchcraft)** -- Excel workbook in, Catalyst IOS-XE configs out
 - **[routerjockey-labs](https://github.com/tonhe/routerjockey-labs)** -- companion labs and code for the routerjockey.com series
 - **[asa-audit](https://github.com/tonhe/asa-audit)** -- find dead ACEs and unused objects in ASA configs
 - **[moba2secure](https://github.com/tonhe/moba2secure)** -- migrate MobaXterm sessions to SecureCRT
 - **[fdm-snmp](https://github.com/tonhe/fdm-snmp)** · **[acl-inventory](https://github.com/tonhe/acl-inventory)** · **[pfx2pem](https://github.com/tonhe/pfx2pem)** · **[nxconfig-script](https://github.com/tonhe/nxconfig-script)** -- greatest hits of "there has to be a faster way"
 
-## 🏠 Homelab & glue
+## Homelab & glue
 
 - **[agent-loop](https://github.com/tonhe/agent-loop)** -- reusable GitHub Actions that run Claude Code as an unattended issue-to-PR loop, guardrails in scripts not prompts
 - **[parcel-sync](https://github.com/tonhe/parcel-sync)** -- Gmail shipping notices to Parcel, automatically
 - **[tm](https://github.com/tonhe/tm)** -- a pretty tmux session switcher built on gum
 - **[dotfiles](https://github.com/tonhe/dotfiles)** -- because a fresh shell is a sad shell
 
-## 🌐 Side quests
+## Side quests
 
 | | |
 |---|---|
-| 🏁 **[mattke.racing](https://mattke.racing)** | Build log and timeslips for my 427-powered Chevy Colorado drag truck. Sick Week 2025: DNF. Engine #2 is in progress. I'll be back. |
-| 🗺️ **[dragstrips.org](https://dragstrips.org)** | Every U.S. and Canadian drag strip, past and present, on one map |
-| ♞ **[knightcap.app](https://knightcap.app)** | Daily chess puzzles |
-| 🍖 **[recipes.mattke.net](https://recipes.mattke.net)** | Family recipes from the Mattke kitchens, in the cooks' own words and handwriting |
-| 🌲 **[flatnetworksociety.com](https://flatnetworksociety.com)** | We don't exist. There is no spanning tree. |
+| **[mattke.racing](https://mattke.racing)** | Build log and timeslips for my 427-powered Chevy Colorado drag truck. Sick Week 2025: DNF. Engine #2 is in progress. I'll be back. |
+| **[dragstrips.org](https://dragstrips.org)** | Every U.S. and Canadian drag strip, past and present, on one map |
+| **[knightcap.app](https://knightcap.app)** | Daily chess puzzles |
+| **[recipes.mattke.net](https://recipes.mattke.net)** | Family recipes from the Mattke kitchens, in the cooks' own words and handwriting |
+| **[flatnetworksociety.com](https://flatnetworksociety.com)** | We don't exist. There is no spanning tree. |
 
-## 🧰 Daily drivers
+## Daily drivers
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -92,11 +98,10 @@ brew tap tonhe/tap && brew install viaduct nbor flo headsup
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
 <details>
-<summary><b>🧠 More about me</b></summary>
+<summary><b>More about me</b></summary>
 <br>
 
 - First Linux install: Slackware, 1994. On a Mac since 2008, but still run Ubuntu everywhere it counts.
-- Former freelance writer for InformationWeek's *Network Computing*. Book is on the bucket list.
 - Hobby addict: woodworking, 3D printing, photography, board games, fish tanks, watches, and smoking brisket with a craft beer in hand.
 - Reading: Neal Stephenson, Andy Weir, Pratchett's City Watch, and currently way too much *Dungeon Crawler Carl*.
 - Holding a CCNP and not big on certifications. I'd rather understand how it works.
