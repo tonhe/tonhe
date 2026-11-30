@@ -70,13 +70,11 @@ brew tap tonhe/tap && brew install viaduct nbor flo headsup
 
 ## Side quests
 
-| | |
-|---|---|
-| **[mattke.racing](https://mattke.racing)** | Build log and timeslips for my 427-powered Chevy Colorado drag truck. Sick Week 2025: DNF. Engine #2 is in progress. I'll be back. |
-| **[dragstrips.org](https://dragstrips.org)** | Every U.S. and Canadian drag strip, past and present, on one map |
-| **[knightcap.app](https://knightcap.app)** | Daily chess puzzles |
-| **[recipes.mattke.net](https://recipes.mattke.net)** | Family recipes from the Mattke kitchens, in the cooks' own words and handwriting |
-| **[flatnetworksociety.com](https://flatnetworksociety.com)** | We don't exist. There is no spanning tree. |
+- **[mattke.racing](https://mattke.racing)** -- build log and timeslips for my 427-powered Colorado drag truck
+- **[dragstrips.org](https://dragstrips.org)** -- every U.S. and Canadian drag strip, past and present, on one map
+- **[knightcap.app](https://knightcap.app)** -- daily chess puzzles
+- **[recipes.mattke.net](https://recipes.mattke.net)** -- family recipes in the cooks' own words and handwriting
+- **[flatnetworksociety.com](https://flatnetworksociety.com)** -- we don't exist; there is no spanning tree
 
 ## Daily drivers
 
