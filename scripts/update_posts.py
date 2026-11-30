@@ -16,9 +16,9 @@ lines = []
 for item in root.iter("item"):
     title = (item.findtext("title") or "").strip().replace("[", "\\[").replace("]", "\\]").replace("|", "\\|")
     link = (item.findtext("guid") or item.findtext("link") or "").strip()
-    date = parsedate_to_datetime(item.findtext("pubDate")).strftime("%b %d %Y")
+    date = parsedate_to_datetime(item.findtext("pubDate")).strftime("%b&nbsp;%d&nbsp;%Y")
     if title and link.startswith("https://routerjockey.com/"):
-        lines.append(f"| `*{date}` | `%BLOG-5-POST:` [{title}]({link}) |")
+        lines.append(f"| <code>*{date}</code> | `%BLOG-5-POST:` [{title}]({link}) |")
     if len(lines) == COUNT:
         break
 

@@ -43,11 +43,11 @@ end
 <!-- posts:start -->
 | Timestamp | Message |
 |---|---|
-| `*Nov 24 2026` | `%BLOG-5-POST:` [HopMatrix: The Network Toolkit My Day Job Ships](https://routerjockey.com/hopmatrix-review/) |
-| `*Nov 19 2026` | `%BLOG-5-POST:` [Tailcat: Netcat Over Tailscale's Data Plane, No Account Required](https://routerjockey.com/tailcat/) |
-| `*Nov 17 2026` | `%BLOG-5-POST:` [Spanning Tree Deep Dive, Part 1: The Standard Never Shuts a Port Down](https://routerjockey.com/spanning-tree-deep-dive/) |
-| `*Nov 12 2026` | `%BLOG-5-POST:` [octomon: Is It the Wi-Fi, the ISP or the Internet?](https://routerjockey.com/octomon/) |
-| `*Nov 10 2026` | `%BLOG-5-POST:` [Labs as Code, Part 2: Real Images, Real Topology](https://routerjockey.com/labs-as-code-part-2/) |
+| <code>*Nov&nbsp;24&nbsp;2026</code> | `%BLOG-5-POST:` [HopMatrix: The Network Toolkit My Day Job Ships](https://routerjockey.com/hopmatrix-review/) |
+| <code>*Nov&nbsp;19&nbsp;2026</code> | `%BLOG-5-POST:` [Tailcat: Netcat Over Tailscale's Data Plane, No Account Required](https://routerjockey.com/tailcat/) |
+| <code>*Nov&nbsp;17&nbsp;2026</code> | `%BLOG-5-POST:` [Spanning Tree Deep Dive, Part 1: The Standard Never Shuts a Port Down](https://routerjockey.com/spanning-tree-deep-dive/) |
+| <code>*Nov&nbsp;12&nbsp;2026</code> | `%BLOG-5-POST:` [octomon: Is It the Wi-Fi, the ISP or the Internet?](https://routerjockey.com/octomon/) |
+| <code>*Nov&nbsp;10&nbsp;2026</code> | `%BLOG-5-POST:` [Labs as Code, Part 2: Real Images, Real Topology](https://routerjockey.com/labs-as-code-part-2/) |
 <!-- posts:end -->
 
 ## `tonhe# show inventory`
