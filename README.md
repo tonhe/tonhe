@@ -42,8 +42,8 @@ end
 <pre>
 <b>tonhe# show logging</b>
 *Nov 24: %BLOG-5-POST: <a href="https://routerjockey.com/hopmatrix-review/">HopMatrix: The Network Toolkit My Day Job Ships</a>
-*Nov 19: %BLOG-5-POST: <a href="https://routerjockey.com/tailcat/">Tailcat: Netcat Over Tailscale's Data Plane, No Account…</a>
-*Nov 17: %BLOG-5-POST: <a href="https://routerjockey.com/spanning-tree-deep-dive/">Spanning Tree Deep Dive, Part 1: The Standard Never Shuts a…</a>
+*Nov 19: %BLOG-5-POST: <a href="https://routerjockey.com/tailcat/">Tailcat: Netcat Over Tailscale's Data Plane, No…</a>
+*Nov 17: %BLOG-5-POST: <a href="https://routerjockey.com/spanning-tree-deep-dive/">Spanning Tree Deep Dive, Part 1: The Standard Never…</a>
 *Nov 12: %BLOG-5-POST: <a href="https://routerjockey.com/octomon/">octomon: Is It the Wi-Fi, the ISP or the Internet?</a>
 *Nov 10: %BLOG-5-POST: <a href="https://routerjockey.com/labs-as-code-part-2/">Labs as Code, Part 2: Real Images, Real Topology</a>
 </pre>
@@ -95,7 +95,7 @@ brew tap tonhe/tap && brew install viaduct nbor flo headsup
 <b>tonhe# show interfaces description</b>
 Interface               Status  Protocol  Description
 <a href="https://mattke.racing">mattke.racing</a>           up      down      427 drag truck, engine #2 in progress
-<a href="https://dragstrips.org">dragstrips.org</a>          up      up        Every drag strip in the U.S. and Canada
+<a href="https://dragstrips.org">dragstrips.org</a>          up      up        Every drag strip in North America
 <a href="https://knightcap.app">knightcap.app</a>           up      up        Daily chess puzzles
 <a href="https://recipes.mattke.net">recipes.mattke.net</a>      up      up        Family recipes in the cooks' own hand
 <a href="https://flatnetworksociety.com">flatnetworksociety.com</a>  up      up        We don't exist. No spanning tree.

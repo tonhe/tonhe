@@ -16,8 +16,8 @@ with urllib.request.urlopen(req, timeout=30) as r:
 lines = []
 for item in root.iter("item"):
     title = (item.findtext("title") or "").strip()
-    if len(title) > 62:
-        title = title[:61].rsplit(" ", 1)[0].rstrip(",:;") + "\u2026"
+    if len(title) > 56:
+        title = title[:55].rsplit(" ", 1)[0].rstrip(",:;") + "\u2026"
     link = (item.findtext("guid") or item.findtext("link") or "").strip()
     date = parsedate_to_datetime(item.findtext("pubDate")).strftime("%b %d")
     if title and link.startswith("https://routerjockey.com/"):
