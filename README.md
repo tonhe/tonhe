@@ -60,9 +60,6 @@ brew tap tonhe/tap && brew install viaduct nbor flo headsup
 
 - **[switchcraft](https://github.com/tonhe/switchcraft)** -- Excel workbook in, Catalyst IOS-XE configs out
 - **[routerjockey-labs](https://github.com/tonhe/routerjockey-labs)** -- companion labs and code for the routerjockey.com series
-- **[asa-audit](https://github.com/tonhe/asa-audit)** -- find dead ACEs and unused objects in ASA configs
-- **[moba2secure](https://github.com/tonhe/moba2secure)** -- migrate MobaXterm sessions to SecureCRT
-- **[fdm-snmp](https://github.com/tonhe/fdm-snmp)** · **[acl-inventory](https://github.com/tonhe/acl-inventory)** · **[pfx2pem](https://github.com/tonhe/pfx2pem)** · **[nxconfig-script](https://github.com/tonhe/nxconfig-script)** -- greatest hits of "there has to be a faster way"
 
 ## Homelab & glue
 
