@@ -1,6 +1,9 @@
 <div align="center">
 
-**Breaking networks since 1999. Explaining how since 2008.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="820" alt="$ telnet routerjockey.com -- Breaking networks since 1999. Explaining how since 2008.">
+</picture>
 
 [![routerjockey.com](https://img.shields.io/badge/blog-routerjockey.com-0a66c2?style=for-the-badge&logo=rss&logoColor=white)](https://routerjockey.com)
 [![anthonymattke.com](https://img.shields.io/badge/web-anthonymattke.com-222?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anthonymattke.com)
@@ -41,6 +44,16 @@ line con 0
 end
 ```
 
+## Latest from routerjockey.com
+
+<!-- posts:start -->
+- [HopMatrix: The Network Toolkit My Day Job Ships](https://routerjockey.com/hopmatrix-review/) <sub>Nov 24, 2026</sub>
+- [Tailcat: Netcat Over Tailscale's Data Plane, No Account Required](https://routerjockey.com/tailcat/) <sub>Nov 19, 2026</sub>
+- [Spanning Tree Deep Dive, Part 1: The Standard Never Shuts a Port Down](https://routerjockey.com/spanning-tree-deep-dive/) <sub>Nov 17, 2026</sub>
+- [octomon: Is It the Wi-Fi, the ISP or the Internet?](https://routerjockey.com/octomon/) <sub>Nov 12, 2026</sub>
+- [Labs as Code, Part 2: Real Images, Real Topology](https://routerjockey.com/labs-as-code-part-2/) <sub>Nov 10, 2026</sub>
+<!-- posts:end -->
+
 ## Network tools
 
 - **[viaduct](https://github.com/tonhe/viaduct)** -- terminal-native traceroute with real-time ECMP multipath discovery
@@ -53,6 +66,8 @@ end
 ```bash
 brew tap tonhe/tap && brew install viaduct nbor flo headsup
 ```
+
+<img src="https://github.com/tonhe/viaduct/raw/main/img/demo.gif" alt="viaduct tracing ECMP paths in a terminal" width="820">
 
 ## Network automation
 
