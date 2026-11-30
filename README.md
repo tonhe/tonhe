@@ -1,7 +1,5 @@
 <div align="center">
 
-# Tony Mattke
-
 **Breaking networks since 1999. Explaining how since 2008.**
 
 [![routerjockey.com](https://img.shields.io/badge/blog-routerjockey.com-0a66c2?style=for-the-badge&logo=rss&logoColor=white)](https://routerjockey.com)
