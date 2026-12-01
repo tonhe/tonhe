@@ -44,11 +44,11 @@ end
 <b>tonhe#show logging</b>
 Log Buffer (8192 bytes):
 
+*Dec  1 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/lacp-keys-and-selection/">Link Aggregation Deep Dive, Part 3: Two Keys and Nobody...</a>
 *Nov 24 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/hopmatrix-review/">HopMatrix: The Network Toolkit My Day Job Ships</a>
 *Nov 19 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/tailcat/">Tailcat: Netcat Over Tailscale's Data Plane, No Account...</a>
 *Nov 17 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/spanning-tree-deep-dive/">Spanning Tree Deep Dive, Part 1: The Standard Never...</a>
 *Nov 12 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/octomon/">octomon: Is It the Wi-Fi, the ISP or the Internet?</a>
-*Nov 10 09:00:00.000: %BLOG-5-POST: <a href="https://routerjockey.com/labs-as-code-part-2/">Labs as Code, Part 2: Real Images, Real Topology</a>
 </pre>
 <!-- posts:end -->
 
